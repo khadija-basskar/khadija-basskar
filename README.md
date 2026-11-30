@@ -1,18 +1,52 @@
-# 💫 About Me:
-🔭 I'm currently working on<br>IntelliOps, a DevSecOps project where I'm in charge of the AI/Python side: LLM agents, LangGraph and RAG. I'm also doing Docker, CI/CD and JavaFX labs.<br><br>👯 I'm looking to collaborate on<br>DevOps, AI and automation projects, and beginner-friendly open-source repos.<br><br>🤝 I'm looking for help with<br>Production-ready LLM agents and CI/CD pipelines, and finding a PFA internship abroad.<br><br>🌱 I'm currently learning<br>LangGraph and RAG, Docker, GitHub Actions, Java, and cloud technologies (OCI, microservices, DevOps).<br><br>💬 Ask me about<br>Power Platform (Power Apps, Power BI, Power Automate), SharePoint, Oracle SQL/PL-SQL, and my internship at Yazaki.<br><br>⚡ 
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:2DD4BF&height=200&section=header&text=Khadija%20Basskar&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Software%20Engineering%20Student%20%7C%20ENSA%20Tanger&descSize=18&descAlignY=62" width="100%" alt="Khadija Basskar banner"/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/khadija basskar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:basskar.khadija@etu.uae.ac.ma) 
+<a href="https://github.com/khadija-basskar">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=640&lines=DevOps+%26+DevSecOps+enthusiast;AI+agents+with+Python+%7C+LangGraph+%7C+RAG;Power+Platform+%26+business+automation" alt="Typing tagline" />
+</a>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=khadija-basskar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=khadija-basskar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=khadija-basskar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khadija-basskar-a02056354/)
+[![Email](https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basskar.khadija@etu.uae.ac.ma)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=khadija-basskar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👩‍💻 About Me
+
+First-year engineering student in **Software Engineering** at **ENSA Tanger**. I enjoy building reliable, automated systems, from CI/CD pipelines and containers to AI agents and internal business apps. I've also interned at **Yazaki**, where I built Power Apps and Power BI solutions for business support teams.
+
+## 🎯 Currently
+
+| | |
+|---|---|
+| 🔭 **Working on** | **IntelliOps**, a DevSecOps project where I lead the AI/Python side (LLM agents, LangGraph, RAG), plus Docker, CI/CD and JavaFX labs |
+| 🌱 **Learning** | LangGraph and RAG, Docker, GitHub Actions, Java, and cloud (OCI, microservices, DevOps) |
+| 🤝 **Open to** | Collaborations on DevOps, AI and automation projects, and a PFA internship abroad |
+| 💬 **Ask me about** | Power Platform (Power Apps, Power BI, Power Automate), SharePoint, Oracle SQL/PL-SQL |
+
+## 🛠️ Tech Stack
+
+**Languages**<br/>
+![Python](https://skillicons.dev/icons?i=py,java,cpp,js,php&theme=dark)
+
+**Web & Backend**<br/>
+![Web](https://skillicons.dev/icons?i=html,react,nodejs,express,fastapi,nginx&theme=dark)
+
+**Databases**<br/>
+![DB](https://skillicons.dev/icons?i=mysql,postgres&theme=dark) ![Oracle](https://img.shields.io/badge/Oracle-0F766E?style=for-the-badge&logo=oracle&logoColor=white)
+
+**DevOps & Tools**<br/>
+![Tools](https://skillicons.dev/icons?i=docker,git,github,githubactions,figma,jira&theme=dark)
+
+**Power Platform**<br/>
+![Power Apps](https://img.shields.io/badge/Power_Apps-0F766E?style=for-the-badge&logo=powerapps&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-0F766E?style=for-the-badge&logo=powerbi&logoColor=white) ![Power Automate](https://img.shields.io/badge/Power_Automate-0F766E?style=for-the-badge&logo=powerautomate&logoColor=white) ![SharePoint](https://img.shields.io/badge/SharePoint-0F766E?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:2DD4BF&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
