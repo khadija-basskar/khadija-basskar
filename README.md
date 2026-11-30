@@ -19,6 +19,7 @@ I'm a **second-year Software Engineering student at ENSA Tanger** who likes turn
 - **DevOps & DevSecOps**: Git Flow, CI/CD with GitHub Actions, Docker, image scanning with Trivy
 - **AI & agents**: Python, LangGraph, RAG, LLM-powered applications
 - **Business automation**: Power Apps, Power BI, Power Automate and SharePoint, applied during my internship at **Yazaki Morocco**
+- **Trusted talent platforms**: I built Pheracore, where student portfolios are verified by professors and discoverable by recruiters
 
 I care about code that is readable, pipelines that are reproducible, and tools that real teams actually use.
 
@@ -29,8 +30,7 @@ I care about code that is readable, pipelines that are reproducible, and tools t
 | Project | What it is | Stack | Status |
 |---|---|---|---|
 | **IntelliOps** | DevSecOps project where I lead the AI/Python side: LLM agents, orchestration and retrieval | `Python` `LangGraph` `RAG` `Docker` `GitHub Actions` | 🔒 In progress (private repo) |
-| **Pheracore** | AI-powered career recommendation system, with a full engineering report | `Python` `AI/ML` | ✅ Completed |
-| **Career & Portfolio Platform** | Web platform for student career and portfolio management | `Full-stack web` `Databases` | ✅ Completed |
+| **Pheracore** | Portfolio platform where recruiters discover student profiles. Every portfolio is verified by the student's professors, so recruiters can trust what they see | `AI/ML` `Web platform` | ✅ Completed |
 | **Roomora** | Oracle database design and implementation project | `Oracle SQL` `PL/SQL` | ✅ Completed |
 | **Ministatus Docker** | Containerized app with CI/CD pipeline, security scan and registry publishing | `Docker` `GitHub Actions` `Trivy` `Docker Hub` | ✅ Completed |
 
