@@ -1,18 +1,4 @@
-## Hi there 👋
-
-<!--
-**khadija-basskar/khadija-basskar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...# 💫 About Me:
+# 💫 About Me:
 🔭 I'm currently working on<br>IntelliOps, a DevSecOps project where I'm in charge of the AI/Python side: LLM agents, LangGraph and RAG. I'm also doing Docker, CI/CD and JavaFX labs.<br><br>👯 I'm looking to collaborate on<br>DevOps, AI and automation projects, and beginner-friendly open-source repos.<br><br>🤝 I'm looking for help with<br>Production-ready LLM agents and CI/CD pipelines, and finding a PFA internship abroad.<br><br>🌱 I'm currently learning<br>LangGraph and RAG, Docker, GitHub Actions, Java, and cloud technologies (OCI, microservices, DevOps).<br><br>💬 Ask me about<br>Power Platform (Power Apps, Power BI, Power Automate), SharePoint, Oracle SQL/PL-SQL, and my internship at Yazaki.<br><br>⚡ Fun fact<br>Vice President of the MASKOVAT Club, and I helped organize IT Days. I like turning messy business processes into clean apps and dashboards.
 
 
@@ -30,4 +16,3 @@ Here are some ideas to get you started:
 [![](https://komarev.com/ghpvc/?username=khadija-basskar&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
--->
