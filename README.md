@@ -25,16 +25,6 @@ I care about code that is readable, pipelines that are reproducible, and tools t
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | What it is | Stack | Status |
-|---|---|---|---|
-| **IntelliOps** | DevSecOps project where I lead the AI/Python side: LLM agents, orchestration and retrieval | `Python` `LangGraph` `RAG` `Docker` `GitHub Actions` | 🔒 In progress (private repo) |
-| **Pheracore** | Portfolio platform where recruiters discover student profiles. Every portfolio is verified by the student's professors, so recruiters can trust what they see | `AI/ML` `Web platform` | ✅ Completed |
-| **Roomora** | Oracle database design and implementation project | `Oracle SQL` `PL/SQL` | ✅ Completed |
-| **Ministatus Docker** | Containerized app with CI/CD pipeline, security scan and registry publishing | `Docker` `GitHub Actions` `Trivy` `Docker Hub` | ✅ Completed |
-
----
 
 ## 💼 Experience & Leadership
 
