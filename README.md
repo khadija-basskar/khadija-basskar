@@ -5,8 +5,9 @@
 **Software engineering student at ENSA Tanger, building reliable, automated and intelligent systems.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khadija-basskar-a02056354/)
-[![Email](https://img.shields.io/badge/Email-Contact-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basskar.khadija@etu.uae.ac.ma)
 ![Location](https://img.shields.io/badge/Tangier-Morocco-A78BFA?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+<sub>Email: basskar.khadija@etu.uae.ac.ma</sub>
 
 </div>
 
@@ -120,7 +121,7 @@ Took part in technical workshops and collaborative projects promoting learning a
 
 - Building **IntelliOps**: agent orchestration with LangGraph and RAG on a DevSecOps foundation
 - Deepening my skills in Docker, GitHub Actions, Java and cloud-native DevOps (OCI, microservices)
-- **Looking for** a PFA internship abroad in DevOps, AI or automation
+- **Looking for** an internship in DevOps, AI or automation
 - **Open to** collaborations on DevOps, AI and automation projects
 
 ---
@@ -141,7 +142,9 @@ Took part in technical workshops and collaborative projects promoting learning a
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khadija-basskar-a02056354/)
-[![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basskar.khadija@etu.uae.ac.ma)
+[![Email](https://img.shields.io/badge/basskar.khadija%40etu.uae.ac.ma-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basskar.khadija@etu.uae.ac.ma)
+
+Email: basskar.khadija@etu.uae.ac.ma
 
 <sub>*Build it reliable. Automate it. Ship it.*</sub>
 
