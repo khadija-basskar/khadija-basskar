@@ -42,10 +42,10 @@ I value readable code, reproducible pipelines, and tools that real teams actuall
 ## Experience & Leadership
 
 **Power Platform Intern · Yazaki Morocco** *(July 2026, on site, Tangier)*
-Supported the IT team of the Business Support Center: developed and maintained business applications with Microsoft **Power Apps** and contributed to workflow improvement initiatives. Wrote the training documentation for the internal **Invoice Control Application**, covering the Purchasing interface, bulk actions and credit note status tracking.
+Supported the IT team of the Business Support Center: developed and maintained business applications with Microsoft **Power Apps** and contributed to digital transformation and workflow improvement initiatives.
 <!-- Add a number: users, teams or processes covered -->
 
-`Power Apps` `Power Automate` `SharePoint` `Technical documentation`
+`Power Apps` `Power Automate` `SharePoint`
 
 **Vice President · Club MASKOVAT, ENSA Tanger**
 Supported club leadership by managing the team, coordinating activities and ensuring smooth communication.
@@ -59,6 +59,12 @@ Took part in technical workshops and collaborative projects.
 ---
 
 ## Featured Projects
+
+### Invoice Control Application: Training Documentation *(Yazaki Morocco internship)*
+Training material for the Purchasing interface of an internal Power Platform application used by business teams, including bulk actions and credit note status tracking.
+<!-- Add a number: how many users or teams use the application -->
+
+`Power Apps` `Technical documentation`
 
 ### IntelliOps: Agent Orchestration on a DevSecOps Foundation *(in progress)*
 A multi-agent system that orchestrates specialized agents with **LangGraph** and **RAG**, built on a Git Flow and CI/CD pipeline.
@@ -83,7 +89,7 @@ A web platform where students create digital portfolios **verified by their prof
 
 <br>
 
-**[ministatus-docker](https://github.com/khadija-basskar/ministatus-docker):** Small service shipped with a secure CI/CD pipeline: optimized Dockerfile, SemVer tags, GitHub Actions (build, test, Trivy scan, Docker Hub publish), Docker Compose and Dependabot.
+**ministatus-docker:** Small service shipped with a secure CI/CD pipeline: optimized Dockerfile, SemVer tags, GitHub Actions (build, test, Trivy scan, Docker Hub publish), Docker Compose and Dependabot.
 `Docker` `GitHub Actions` `Trivy` `Docker Hub`
 
 **Interactive Generative Studio:** Flask web app for generative art and interactive data visualization.
