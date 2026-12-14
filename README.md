@@ -5,8 +5,9 @@
 **Software engineering student at ENSA Tanger, building reliable, automated and intelligent systems.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khadija-basskar-a02056354/)
-[![Email](https://img.shields.io/badge/Email-Contact-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basskar.khadija@etu.uae.ac.ma)
-[![Location](https://img.shields.io/badge/Tangier-Morocco-A78BFA?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/khadija-basskar)
+[![Email](https://img.shields.io/badge/Email-Contact-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=basskar.khadija@etu.uae.ac.ma)
+
+<sub>Tangier, Morocco</sub>
 
 </div>
 
@@ -141,7 +142,7 @@ Took part in technical workshops and collaborative projects promoting learning a
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khadija-basskar-a02056354/)
-[![Email](https://img.shields.io/badge/Email-Contact-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basskar.khadija@etu.uae.ac.ma)
+[![Email](https://img.shields.io/badge/Email-Contact-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=basskar.khadija@etu.uae.ac.ma)
 
 <sub>basskar.khadija@etu.uae.ac.ma</sub>
 
