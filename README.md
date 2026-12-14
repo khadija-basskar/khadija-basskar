@@ -14,27 +14,29 @@
 
 ## About
 
-I am a second-year Software Engineering student at **ENSA Tanger** (Abdelmalek Essaadi University). I enjoy turning manual, error-prone processes into clean, automated and well-tested systems. My work focuses on four areas:
+I am a second-year Software Engineering student at **ENSA Tanger** (Abdelmalek Essaadi University), with solid foundations in algorithmics and object-oriented programming. I enjoy turning manual, error-prone processes into clean, automated and well-tested systems. My work focuses on four areas:
 
 - **DevOps & DevSecOps:** Git Flow, CI/CD with GitHub Actions, Docker, vulnerability scanning with Trivy
 - **AI & agents:** Python, LangGraph, RAG, LLM-powered applications, recommendation systems
-- **Full-stack development:** React, Node.js, FastAPI, PHP (MVC, Laravel), relational databases
-- **Business automation:** Power Apps, Power BI, Power Automate and SharePoint, applied during my internship at Yazaki Morocco
+- **Full-stack development:** React, Vue.js, FastAPI, PHP (MVC, Laravel), Oracle and MySQL databases
+- **Business automation:** Power Apps and Power Automate, applied during my internship at Yazaki Morocco
 
 I value readable code, reproducible pipelines, and tools that real teams actually use.
+
+**Languages:** Arabic (native) · French (B2) · English (B2)
 
 ---
 
 ## Featured Projects
 
 ### PheraCore: Verified Career & Portfolio Platform
-A web platform where students publish portfolios that are **verified by their professors**, and where recruiters can discover trustworthy profiles.
-- Separate **Professor** and **Professional (recruiter)** spaces with multi-role authentication
-- **AI recommendation microservice** (Python, FastAPI) using TF-IDF vectorization with cosine similarity / logistic regression to match profiles and opportunities
-- Containerized with **Docker**
-- Documented in a full technical engineering report
+A secure web platform where students create and manage digital portfolios that are **verified by their professors**, and where recruiters can discover trustworthy profiles. *I was the team deputy, coordinating tasks and tracking project progress.*
+- Authentication and separate **Professor** and **Professional (recruiter)** spaces with multi-role access
+- Dynamic display of student projects
+- **AI recommendation microservice** (Python, FastAPI) using TF-IDF vectorization with cosine similarity / logistic regression
+- Containerized with **Docker**, API testing with Postman, full technical engineering report
 
-`Python` `FastAPI` `React` `Node.js` `Docker` `scikit-learn`
+`JavaScript` `Vue.js` `React` `Prisma` `FastAPI` `Docker` `Postman` `Git/GitHub`
 
 ### IntelliOps: Agent Orchestration on a DevSecOps Foundation *(in progress)*
 A multi-agent system that orchestrates specialized agents with **LangGraph** and **RAG**, built on top of a Git Flow and CI/CD pipeline.
@@ -52,10 +54,15 @@ A small service packaged and shipped the way a production service would be.
 
 `Docker` `GitHub Actions` `Trivy` `Docker Hub`
 
+### Interactive Generative Studio: Flask Web App
+A Python/Flask web application dedicated to generative art and interactive data visualization.
+
+`Python` `Flask` `Pandas` `Matplotlib` `OpenCV` `Pygame`
+
 ### Invoice Control Application: Training Documentation (Yazaki Morocco)
 Training material for the Purchasing interface of an internal Power Platform application used by business teams, including bulk actions and credit note status tracking.
 
-`Power Apps` `SharePoint` `Technical documentation`
+`Power Apps` `Technical documentation`
 
 ### Roomora: Oracle Database Project
 A relational database design and implementation project supervised by a professor, using Oracle SQL and PL/SQL.
@@ -66,14 +73,17 @@ A relational database design and implementation project supervised by a professo
 
 ## Experience & Leadership
 
-**Power Platform Intern · Yazaki Morocco** *(July 2026)*
-Designed and built Power Apps and Power BI solutions for business support teams, and produced training documentation for the internal Invoice Control Application.
+**Power Platform Intern · Yazaki Morocco** *(July 2026, on site, Tangier)*
+Supported the IT team of the Business Support Center (BSC): developed and maintained business applications with Microsoft Power Apps, contributed to digital transformation and workflow improvement initiatives, and produced training documentation for the internal Invoice Control Application.
 
-**Vice President · Club Maskovat**
-Lead the club's activities, coordinate teams and drive member engagement.
+**Vice President · Club MASKOVAT, ENSA Tanger**
+Supported club leadership by managing the team, coordinating activities and ensuring smooth communication and teamwork.
 
-**Logistics Manager · IT Days**
-Planned and coordinated the logistics of a student tech event, from team coordination to on-site execution.
+**Logistics Manager · IT Days, Computer Science Club, ENSA Tanger**
+Supervised the event logistics from preparation to execution, ensuring efficient organization and teamwork.
+
+**Member · Computer Science Club, ENSA Tanger**
+Took part in technical workshops and collaborative projects promoting learning and innovation in IT.
 
 ---
 
@@ -83,12 +93,13 @@ Planned and coordinated the logistics of a student tech event, from team coordin
 
 | | |
 |---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-6D28D9?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-6D28D9?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-6D28D9?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-6D28D9?style=flat-square&logo=javascript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-6D28D9?style=flat-square&logo=php&logoColor=white) |
-| **Web & Backend** | ![React](https://img.shields.io/badge/React-6D28D9?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6D28D9?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-6D28D9?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-6D28D9?style=flat-square&logo=fastapi&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-6D28D9?style=flat-square&logo=laravel&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-6D28D9?style=flat-square&logo=nginx&logoColor=white) |
-| **Databases** | ![Oracle](https://img.shields.io/badge/Oracle-6D28D9?style=flat-square&logo=oracle&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-6D28D9?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6D28D9?style=flat-square&logo=postgresql&logoColor=white) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-6D28D9?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-6D28D9?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6D28D9?style=flat-square&logo=githubactions&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-6D28D9?style=flat-square&logo=aquasecurity&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-6D28D9?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-6D28D9?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-6D28D9?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-6D28D9?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-6D28D9?style=flat-square&logo=javascript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-6D28D9?style=flat-square&logo=php&logoColor=white) |
+| **Web & Backend** | ![React](https://img.shields.io/badge/React-6D28D9?style=flat-square&logo=react&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-6D28D9?style=flat-square&logo=vuedotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6D28D9?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-6D28D9?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-6D28D9?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-6D28D9?style=flat-square&logo=flask&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-6D28D9?style=flat-square&logo=laravel&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-6D28D9?style=flat-square&logo=prisma&logoColor=white) |
+| **Databases** | ![Oracle](https://img.shields.io/badge/Oracle_SQL_PL/SQL-6D28D9?style=flat-square&logo=oracle&logoColor=white) ![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-6D28D9?style=flat-square&logo=oracle&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-6D28D9?style=flat-square&logo=mysql&logoColor=white) ![JDBC](https://img.shields.io/badge/JDBC-6D28D9?style=flat-square) |
+| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-6D28D9?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-6D28D9?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6D28D9?style=flat-square&logo=githubactions&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-6D28D9?style=flat-square&logo=aquasecurity&logoColor=white) ![Linux](https://img.shields.io/badge/Linux_Ubuntu-6D28D9?style=flat-square&logo=ubuntu&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-6D28D9?style=flat-square&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-6D28D9?style=flat-square&logo=visualstudiocode&logoColor=white) |
 | **AI** | ![LangGraph](https://img.shields.io/badge/LangGraph-6D28D9?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square) ![LLM Agents](https://img.shields.io/badge/LLM_Agents-6D28D9?style=flat-square) |
-| **Power Platform** | ![Power Apps](https://img.shields.io/badge/Power_Apps-6D28D9?style=flat-square&logo=powerapps&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-6D28D9?style=flat-square&logo=powerbi&logoColor=white) ![Power Automate](https://img.shields.io/badge/Power_Automate-6D28D9?style=flat-square&logo=powerautomate&logoColor=white) ![SharePoint](https://img.shields.io/badge/SharePoint-6D28D9?style=flat-square&logo=microsoftsharepoint&logoColor=white) |
+| **Power Platform** | ![Power Apps](https://img.shields.io/badge/Power_Apps-6D28D9?style=flat-square&logo=powerapps&logoColor=white) ![Power Automate](https://img.shields.io/badge/Power_Automate-6D28D9?style=flat-square&logo=powerautomate&logoColor=white) ![SharePoint](https://img.shields.io/badge/SharePoint-6D28D9?style=flat-square&logo=microsoftsharepoint&logoColor=white) |
+| **Networks & Security** | ![Wireshark](https://img.shields.io/badge/Wireshark-6D28D9?style=flat-square&logo=wireshark&logoColor=white) ![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-6D28D9?style=flat-square&logo=cisco&logoColor=white) ![Nagios](https://img.shields.io/badge/Nagios-6D28D9?style=flat-square) ![Web Security](https://img.shields.io/badge/Web_Security_XSS_CSP_TLS-6D28D9?style=flat-square) |
 | **Design & Management** | ![Figma](https://img.shields.io/badge/Figma-6D28D9?style=flat-square&logo=figma&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-6D28D9?style=flat-square&logo=jira&logoColor=white) ![UML](https://img.shields.io/badge/UML-6D28D9?style=flat-square) |
 
 </div>
@@ -97,7 +108,11 @@ Planned and coordinated the logistics of a student tech event, from team coordin
 
 ## Certifications
 
-Certifications from **IBM**, **Microsoft** and **Udemy**. Details on [LinkedIn](https://www.linkedin.com/in/khadija-basskar-a02056354/).
+- **Use Power Platform for Custom & Automated Solutions** · Microsoft
+- **Cloud Native, Microservices, Containers, DevOps and Agile** · IBM
+- **Introduction to Cloud Computing** · IBM
+- **Hands-on Introduction to Linux Commands and Shell Scripting** · IBM
+- **The Complete JavaScript Course 2025: From Zero to Expert!** · Udemy
 
 ---
 
