@@ -39,16 +39,26 @@ I value readable code, reproducible pipelines, and tools that real teams actuall
 
 ---
 
+## Experience & Leadership
+
+**Power Platform Intern · Yazaki Morocco** *(July 2026, on site, Tangier)*
+Supported the IT team of the Business Support Center: developed and maintained business applications with Microsoft **Power Apps** and contributed to workflow improvement initiatives. Wrote the training documentation for the internal **Invoice Control Application**, covering the Purchasing interface, bulk actions and credit note status tracking.
+<!-- Add a number: users, teams or processes covered -->
+
+`Power Apps` `Power Automate` `SharePoint` `Technical documentation`
+
+**Vice President · Club MASKOVAT, ENSA Tanger**
+Supported club leadership by managing the team, coordinating activities and ensuring smooth communication.
+
+**Logistics Manager · IT Days, Computer Science Club, ENSA Tanger**
+Supervised event logistics from preparation to execution.
+
+**Member · Computer Science Club, ENSA Tanger**
+Took part in technical workshops and collaborative projects.
+
+---
+
 ## Featured Projects
-
-### [ministatus-docker](https://github.com/khadija-basskar/ministatus-docker): Containerized Service with a Secure CI/CD Pipeline
-A small service packaged and shipped the way a production service would be.
-- Optimized Dockerfile and `.dockerignore`, semantic versioning (SemVer) tags
-- GitHub Actions pipeline: build, test, image scan with **Trivy**, publish to **Docker Hub**
-- Docker Compose setup and Dependabot for dependency updates
-<!-- Add one metric, e.g. pipeline duration or image size before/after optimization -->
-
-`Docker` `GitHub Actions` `Trivy` `Docker Hub`
 
 ### IntelliOps: Agent Orchestration on a DevSecOps Foundation *(in progress)*
 A multi-agent system that orchestrates specialized agents with **LangGraph** and **RAG**, built on a Git Flow and CI/CD pipeline.
@@ -73,6 +83,9 @@ A web platform where students create digital portfolios **verified by their prof
 
 <br>
 
+**[ministatus-docker](https://github.com/khadija-basskar/ministatus-docker):** Small service shipped with a secure CI/CD pipeline: optimized Dockerfile, SemVer tags, GitHub Actions (build, test, Trivy scan, Docker Hub publish), Docker Compose and Dependabot.
+`Docker` `GitHub Actions` `Trivy` `Docker Hub`
+
 **Interactive Generative Studio:** Flask web app for generative art and interactive data visualization.
 `Python` `Flask` `Pandas` `Matplotlib` `OpenCV` `Pygame`
 
@@ -80,23 +93,6 @@ A web platform where students create digital portfolios **verified by their prof
 `Oracle` `SQL` `PL/SQL`
 
 </details>
-
----
-
-## Experience & Leadership
-
-**Power Platform Intern · Yazaki Morocco** *(July 2026, on site, Tangier)*
-Supported the IT team of the Business Support Center: developed and maintained business applications with Microsoft Power Apps and contributed to workflow improvement initiatives. Wrote the training documentation for the internal **Invoice Control Application**, covering the Purchasing interface, bulk actions and credit note status tracking.
-<!-- Add a number: users, teams or processes covered -->
-
-**Vice President · Club MASKOVAT, ENSA Tanger**
-Supported club leadership by managing the team, coordinating activities and ensuring smooth communication.
-
-**Logistics Manager · IT Days, Computer Science Club, ENSA Tanger**
-Supervised event logistics from preparation to execution.
-
-**Member · Computer Science Club, ENSA Tanger**
-Took part in technical workshops and collaborative projects.
 
 ---
 
